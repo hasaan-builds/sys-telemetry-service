@@ -63,5 +63,6 @@
   "vllm-project/vllm-ascend",
   "zhouxiaoka/autoclip",
   "alibaba/open-code-review",
-  "google-research/paper-orchestra"
+  "google-research/paper-orchestra",
+  "firecrawl/firecrawl"
 ]
