@@ -64,5 +64,6 @@
   "zhouxiaoka/autoclip",
   "alibaba/open-code-review",
   "google-research/paper-orchestra",
-  "firecrawl/firecrawl"
+  "firecrawl/firecrawl",
+  "ag-ui-protocol/ag-ui"
 ]
