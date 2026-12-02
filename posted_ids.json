@@ -65,5 +65,6 @@
   "alibaba/open-code-review",
   "google-research/paper-orchestra",
   "firecrawl/firecrawl",
-  "ag-ui-protocol/ag-ui"
+  "ag-ui-protocol/ag-ui",
+  "cathrynlavery/diagram-design"
 ]
