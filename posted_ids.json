@@ -66,5 +66,6 @@
   "google-research/paper-orchestra",
   "firecrawl/firecrawl",
   "ag-ui-protocol/ag-ui",
-  "cathrynlavery/diagram-design"
+  "cathrynlavery/diagram-design",
+  "agentscope-ai/agentscope"
 ]
