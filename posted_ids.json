@@ -67,5 +67,6 @@
   "firecrawl/firecrawl",
   "ag-ui-protocol/ag-ui",
   "cathrynlavery/diagram-design",
-  "agentscope-ai/agentscope"
+  "agentscope-ai/agentscope",
+  "airbytehq/airbyte"
 ]
