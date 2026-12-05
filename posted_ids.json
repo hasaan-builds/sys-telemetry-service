@@ -68,5 +68,6 @@
   "ag-ui-protocol/ag-ui",
   "cathrynlavery/diagram-design",
   "agentscope-ai/agentscope",
-  "airbytehq/airbyte"
+  "airbytehq/airbyte",
+  "AgriciDaniel/claude-obsidian"
 ]
