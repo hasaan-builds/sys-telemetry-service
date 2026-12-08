@@ -70,5 +70,6 @@
   "agentscope-ai/agentscope",
   "airbytehq/airbyte",
   "agricidaniel/claude-obsidian",
-  "elementalsouls/Claude-BugHunter"
+  "elementalsouls/claude-bughunter",
+  "langbot-app/LangBot"
 ]
