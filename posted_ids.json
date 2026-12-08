@@ -71,5 +71,6 @@
   "airbytehq/airbyte",
   "agricidaniel/claude-obsidian",
   "elementalsouls/claude-bughunter",
-  "langbot-app/LangBot"
+  "langbot-app/langbot",
+  "sickn33/agentic-awesome-skills"
 ]
