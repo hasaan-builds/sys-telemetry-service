@@ -74,5 +74,6 @@
   "langbot-app/langbot",
   "sickn33/agentic-awesome-skills",
   "volcengine/openviking",
-  "Ar9av/obsidian-wiki"
+  "ar9av/obsidian-wiki",
+  "vllm-project/vllm-omni"
 ]
