@@ -76,5 +76,6 @@
   "volcengine/openviking",
   "ar9av/obsidian-wiki",
   "vllm-project/vllm-omni",
-  "MervinPraison/PraisonAI"
+  "mervinpraison/praisonai",
+  "jackwener/OpenCLI"
 ]
