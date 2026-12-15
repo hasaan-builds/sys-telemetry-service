@@ -77,5 +77,6 @@
   "ar9av/obsidian-wiki",
   "vllm-project/vllm-omni",
   "mervinpraison/praisonai",
-  "jackwener/OpenCLI"
+  "jackwener/opencli",
+  "hindsightai/hindsight"
 ]
