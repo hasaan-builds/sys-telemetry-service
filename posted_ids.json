@@ -78,5 +78,6 @@
   "vllm-project/vllm-omni",
   "mervinpraison/praisonai",
   "jackwener/opencli",
-  "hindsightai/hindsight"
+  "hindsightai/hindsight",
+  "debpalash/VoiceStudio"
 ]
