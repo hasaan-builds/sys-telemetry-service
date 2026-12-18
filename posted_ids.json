@@ -81,5 +81,6 @@
   "hindsightai/hindsight",
   "debpalash/voicestudio",
   "kkkkhazix/khazix-skills",
-  "Zaneris/passenger"
+  "zaneris/passenger",
+  "BerriAI/litellm"
 ]
