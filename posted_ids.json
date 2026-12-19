@@ -82,5 +82,6 @@
   "debpalash/voicestudio",
   "kkkkhazix/khazix-skills",
   "zaneris/passenger",
-  "BerriAI/litellm"
+  "berriai/litellm",
+  "HiveForensics-AI/knolo-core"
 ]
