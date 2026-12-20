@@ -83,5 +83,6 @@
   "kkkkhazix/khazix-skills",
   "zaneris/passenger",
   "berriai/litellm",
-  "HiveForensics-AI/knolo-core"
+  "hiveforensics-ai/knolo-core",
+  "livekit/agents"
 ]
