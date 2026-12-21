@@ -84,5 +84,6 @@
   "zaneris/passenger",
   "berriai/litellm",
   "hiveforensics-ai/knolo-core",
-  "livekit/agents"
+  "livekit/agents",
+  "MengTo/Skills"
 ]
