@@ -85,5 +85,6 @@
   "berriai/litellm",
   "hiveforensics-ai/knolo-core",
   "livekit/agents",
-  "MengTo/Skills"
+  "mengto/skills",
+  "earendil-works/pi"
 ]
