@@ -86,5 +86,6 @@
   "hiveforensics-ai/knolo-core",
   "livekit/agents",
   "mengto/skills",
-  "earendil-works/pi"
+  "earendil-works/pi",
+  "NVIDIA/TensorRT-LLM"
 ]
