@@ -87,5 +87,6 @@
   "livekit/agents",
   "mengto/skills",
   "earendil-works/pi",
-  "NVIDIA/TensorRT-LLM"
+  "nvidia/tensorrt-llm",
+  "wanshuiyin/Auto-claude-code-research-in-sleep"
 ]
