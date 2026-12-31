@@ -94,5 +94,6 @@
   "microsoft/agent-lightning",
   "thisnick/agent-wechat",
   "gamer92000/echo-dot-assist",
-  "anhao/ai-pose-gallery-zh"
+  "anhao/ai-pose-gallery-zh",
+  "huggingface/speech-to-speech"
 ]
