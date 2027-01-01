@@ -95,5 +95,6 @@
   "thisnick/agent-wechat",
   "gamer92000/echo-dot-assist",
   "anhao/ai-pose-gallery-zh",
-  "huggingface/speech-to-speech"
+  "huggingface/speech-to-speech",
+  "zhayujie/CowAgent"
 ]
